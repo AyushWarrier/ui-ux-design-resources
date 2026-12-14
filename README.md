@@ -141,6 +141,7 @@ Resources for choosing colors, fonts, and maintaining typography consistency.
 | 3      | [Google Fonts](https://fonts.google.com/)            | A library of free licensed fonts.                        |  
 | 4      | [Cursive Generation Font Pairing Assistant](https://cursive-generation.com/font-pairing-assistant) | Free script-header and body-font pairing guidance; paid fonts and workbooks are separate. |
 | 5      | [Calculation Hub Luminance & Brightness](https://calculation-hub.com/colors/luminance-brightness) | Adds numeric color-brightness comparison alongside the existing palette and font resources. |
+| 6      | [Qilivo Color Blindness Simulator](https://qilivo.com/en/accessibility/color-vision/) | Preview how a chart may appear with different forms of color vision deficiency. |
 
 ---
 
