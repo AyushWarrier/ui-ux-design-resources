@@ -70,6 +70,7 @@ Platforms to discover UI/UX trends, patterns, and inspiration.
 | 21     | [Pageflows](https://pageflows.com/)                                             | Explore real-world user flows and design patterns from leading apps and websites.                                        |
 | 22     | [Websitevice](https://websitevice.com/)                                         | Discover website inspirations with smart filters that help you quickly find the styles and ideas you're searching for.   |
 | 23     | [Design Details](https://designdetails.io/)                                | Explore real website designs with full-page captures, motion recordings, typography, and color breakdowns.              |
+| 24     | [Refto Explore](https://refto.one/explore)                                      | A curated gallery of landing pages, portfolios and SaaS websites, browsable by category, style and topic.               |
 
 ---
 
