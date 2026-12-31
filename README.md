@@ -199,7 +199,6 @@ Guides and platforms for landing UI/UX design jobs and freelance gigs.
 | 4      | [Flowremote](https://www.flowremote.io/)                  | Access to full-time, part-time, and freelance jobs              |  
 | 5      | [DesignerJobs.io](https://designerjobs.io/) | UX, UI, product, and graphic design job listings with remote-work filters. |
 
-
 ---
 
 ## 📊 UX Case Studies  
