@@ -197,6 +197,8 @@ Guides and platforms for landing UI/UX design jobs and freelance gigs.
 | 2      | [AngelList](https://angel.co/)                            | Startup jobs for designers, developers, and marketers.          |  
 | 3      | [Contra](https://contra.com/)                             | Best website for freelancers to reach clients.                  |  
 | 4      | [Flowremote](https://www.flowremote.io/)                  | Access to full-time, part-time, and freelance jobs              |  
+| 5      | [DesignerJobs.io](https://designerjobs.io/) | UX, UI, product, and graphic design job listings with remote-work filters. |
+
 
 ---
 
