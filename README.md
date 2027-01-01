@@ -143,6 +143,7 @@ Resources for choosing colors, fonts, and maintaining typography consistency.
 | 4      | [Cursive Generation Font Pairing Assistant](https://cursive-generation.com/font-pairing-assistant) | Free script-header and body-font pairing guidance; paid fonts and workbooks are separate. |
 | 5      | [Calculation Hub Luminance & Brightness](https://calculation-hub.com/colors/luminance-brightness) | Adds numeric color-brightness comparison alongside the existing palette and font resources. |
 | 6      | [Qilivo Color Blindness Simulator](https://qilivo.com/en/accessibility/color-vision/) | Preview how a chart may appear with different forms of color vision deficiency. |
+| 7      | [Pik](https://actnow.dev/pik)                        | Desktop color picker for Mac and Windows: pick any pixel, save palettes, check WCAG contrast, copy as code. Paid, 15-day trial, in beta. |
 
 ---
 
